@@ -1,7 +1,7 @@
 "$schema" = 'https://starship.rs/config-schema.json'
 
 format = """
-[╭──\\(](color_frame)\
+[┌──\\(](color_frame)\
 $sudo\
 $username\
 [@](color_frame)\
@@ -25,7 +25,7 @@ $fill\
 $cmd_duration\
 $time\
 $line_break\
-[╰─](color_frame)\
+[└─](color_frame)\
 $character"""
 
 #palette = 'ry'
